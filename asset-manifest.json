@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "./static/css/main.6d84d4ff.css",
+    "main.js": "./static/js/main.d2f0dc89.js",
+    "static/media/outside_02.jpg": "./static/media/outside_02.d71920a4940868808e28.jpg",
+    "index.html": "./index.html",
+    "main.6d84d4ff.css.map": "./static/css/main.6d84d4ff.css.map",
+    "main.d2f0dc89.js.map": "./static/js/main.d2f0dc89.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d84d4ff.css",
+    "static/js/main.d2f0dc89.js"
+  ]
+}
